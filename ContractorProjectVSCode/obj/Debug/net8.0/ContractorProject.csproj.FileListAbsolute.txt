@@ -1,0 +1,14 @@
+C:\Users\hp\Downloads\ContractorProjectVSCode (1)\ContractorProjectVSCode\bin\Debug\net8.0\ContractorProject.exe
+C:\Users\hp\Downloads\ContractorProjectVSCode (1)\ContractorProjectVSCode\bin\Debug\net8.0\ContractorProject.deps.json
+C:\Users\hp\Downloads\ContractorProjectVSCode (1)\ContractorProjectVSCode\bin\Debug\net8.0\ContractorProject.runtimeconfig.json
+C:\Users\hp\Downloads\ContractorProjectVSCode (1)\ContractorProjectVSCode\bin\Debug\net8.0\ContractorProject.dll
+C:\Users\hp\Downloads\ContractorProjectVSCode (1)\ContractorProjectVSCode\bin\Debug\net8.0\ContractorProject.pdb
+C:\Users\hp\Downloads\ContractorProjectVSCode (1)\ContractorProjectVSCode\obj\Debug\net8.0\ContractorProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Downloads\ContractorProjectVSCode (1)\ContractorProjectVSCode\obj\Debug\net8.0\ContractorProject.AssemblyInfoInputs.cache
+C:\Users\hp\Downloads\ContractorProjectVSCode (1)\ContractorProjectVSCode\obj\Debug\net8.0\ContractorProject.AssemblyInfo.cs
+C:\Users\hp\Downloads\ContractorProjectVSCode (1)\ContractorProjectVSCode\obj\Debug\net8.0\ContractorProject.csproj.CoreCompileInputs.cache
+C:\Users\hp\Downloads\ContractorProjectVSCode (1)\ContractorProjectVSCode\obj\Debug\net8.0\ContractorProject.dll
+C:\Users\hp\Downloads\ContractorProjectVSCode (1)\ContractorProjectVSCode\obj\Debug\net8.0\refint\ContractorProject.dll
+C:\Users\hp\Downloads\ContractorProjectVSCode (1)\ContractorProjectVSCode\obj\Debug\net8.0\ContractorProject.pdb
+C:\Users\hp\Downloads\ContractorProjectVSCode (1)\ContractorProjectVSCode\obj\Debug\net8.0\ContractorProject.genruntimeconfig.cache
+C:\Users\hp\Downloads\ContractorProjectVSCode (1)\ContractorProjectVSCode\obj\Debug\net8.0\ref\ContractorProject.dll
